@@ -9,10 +9,7 @@ This project analyses historical rainfall data and forecasts future rainfall usi
 To identify trends and seasonal patterns in rainfall and build a model that predicts future values.
 
 ## Dataset
-- Source: [dataset source]
-- Period: [start year] to [end year]
-- Frequency: [monthly / annual]
-- Target variable: [column name]
+ Source: https://d3ilbtxij3aepc.cloudfront.net/projects/AI-Capstone-Projects/PRAICP-1004-RainfallTS.zip
 
 ## Workflow
 1. Data loading and cleaning
